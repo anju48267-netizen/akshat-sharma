@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mysteries of the World</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+color:white;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+letter-spacing:3px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin-bottom:30px;
+opacity:0.9;
+}
+
+.btn{
+background:#ff9800;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#e68900;
+transform:scale(1.05);
+}
+
+/* ABOUT SECTION */
+
+.about{
+background:white;
+color:#333;
+padding:80px 20px;
+text-align:center;
+}
+
+.about h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* CHAPTER SECTION */
+
+.chapters{
+padding:80px 20px;
+text-align:center;
+}
+
+.chapters h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.chapter-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+color:#333;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>MYSTERIES OF THE WORLD</h1>
+<p>Questions Science Still Can’t Answer. Explore ancient secrets, unexplained phenomena, and mysteries that continue to puzzle humanity.</p>
+<button class="btn">Buy Now</button>
+</section>
+
+<section class="about">
+<h2>About the Book</h2>
+<p>This book dives into the greatest unsolved mysteries of our world — from lost civilizations and strange disappearances to cosmic questions science still struggles to answer.</p>
+</section>
+
+<section class="chapters">
+<h2>What You’ll Discover</h2>
+
+<div class="chapter-list">
+<div class="card">
+<h3>The Bermuda Triangle</h3>
+<p>Strange disappearances and unexplained events in the Atlantic Ocean.</p>
+</div>
+
+<div class="card">
+<h3>The Lost City of Atlantis</h3>
+<p>Was it real or just a myth? The truth behind the legend.</p>
+</div>
+
+<div class="card">
+<h3>Dark Matter</h3>
+<p>The invisible substance that makes up most of the universe.</p>
+</div>
+
+<div class="card">
+<h3>Ancient Pyramids</h3>
+<p>How were these massive structures built without modern tools?</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Mysteries of the World | Created by Akshat Sharma
+</footer>
+
+</body>
+</html>
+
+
+
